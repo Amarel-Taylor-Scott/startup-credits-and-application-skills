@@ -1,4 +1,4 @@
-name: Validate Skills
+name: Validate Skills & Workflow Kit
 
 on:
   push:
@@ -14,14 +14,4 @@ jobs:
         with:
           python-version: "3.12"
       - run: |
-          python3 - <<'PY'
-          from pathlib import Path
-          skills = sorted(Path("skills").glob("*/SKILL.md"))
-          assert skills, "No skills/*/SKILL.md found"
-          for sk in skills:
-              txt = sk.read_text(encoding="utf-8")
-              assert txt.startswith("---\n"), f"Missing frontmatter: {sk}"
-              assert "name:" in txt and "description:" in txt, f"Incomplete frontmatter: {sk}"
-              assert "\u2014" not in txt, f"Em dash found: {sk}"
-          print(f"Validated {len(skills)} skills cleanly.")
-          PY
+          PYTHONPATH=src python3 -m unittest discover -s tests -p "test_*.py" -v

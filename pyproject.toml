@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "startup-credits-and-application-skills"
+version = "0.2.0"
+description = "Pure-stdlib grid-governed opportunity EV/hour ranker, allocation expiration burn planner, cited-submission verifier, SCD Type 2 receipt ledger, and agent SKILL.md playbooks."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+authors = [{ name = "Taylor Amarel" }]
+classifiers = [
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+]
+
+[project.scripts]
+opportunity-workflow-kit = "opportunity_workflow_kit.cli:main"
+
+[tool.setuptools]
+packages = ["opportunity_workflow_kit", "opportunity_workflow_kit.config"]
+
+[tool.setuptools.package-dir]
+"" = "src"
+"opportunity_workflow_kit.config" = "config"
+
+[tool.setuptools.package-data]
+"opportunity_workflow_kit.config" = ["*.json"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

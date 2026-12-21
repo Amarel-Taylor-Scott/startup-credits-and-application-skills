@@ -1,0 +1,61 @@
+{
+  "schema_id": "universal.opportunity_workflow_grid.v1",
+  "generation": 1,
+  "active_cell_id": "verified_non_dilutive_v1",
+  "parameters": {
+    "analog_scale_max": {
+      "type": "float_range",
+      "low": 10.0,
+      "active": 100.0,
+      "high": 1000.0
+    },
+    "decimal_round_places": {
+      "type": "integer_range",
+      "low": 0,
+      "active": 2,
+      "high": 8
+    },
+    "json_indent_spaces": {
+      "type": "integer_range",
+      "low": 0,
+      "active": 2,
+      "high": 8
+    },
+    "expiration_alert_horizons_days": {
+      "type": "choice",
+      "values": [[60, 30, 14]],
+      "active": [60, 30, 14]
+    },
+    "allowed_epistemic_tags": {
+      "type": "choice",
+      "values": [["measured", "modeled", "unknown"]],
+      "active": ["measured", "modeled", "unknown"]
+    },
+    "required_citation_scheme": {
+      "type": "choice",
+      "values": ["https"],
+      "active": "https"
+    },
+    "genesis_hash_char": {
+      "type": "choice",
+      "values": ["0"],
+      "active": "0"
+    },
+    "genesis_hash_length": {
+      "type": "integer_range",
+      "low": 16,
+      "active": 64,
+      "high": 128
+    },
+    "secret_firewall_prefixes": {
+      "type": "choice",
+      "values": [["sk_live_", "sk_test_", "rk_live_", "ghp_", "github_pat_", "AKIA", "ASIA", "xoxb-", "Bearer "]],
+      "active": ["sk_live_", "sk_test_", "rk_live_", "ghp_", "github_pat_", "AKIA", "ASIA", "xoxb-", "Bearer "]
+    },
+    "forbidden_domain_tokens": {
+      "type": "choice",
+      "values": [["real_estate", "mortgage", "healthcare", "hospital", "clinic", "patient", "fintech", "hospitality", "hotel", "ecommerce", "parcel_permits"]],
+      "active": ["real_estate", "mortgage", "healthcare", "hospital", "clinic", "patient", "fintech", "hospitality", "hotel", "ecommerce", "parcel_permits"]
+    }
+  }
+}
