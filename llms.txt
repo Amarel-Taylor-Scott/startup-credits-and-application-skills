@@ -1,0 +1,36 @@
+# startup-credits-and-application-skills
+
+> Reusable agent SKILL.md playbooks for startup opportunity audits, cited applications, free-tier tracking, and SCD2 deadline ledgers.
+
+## Start here
+
+- [README](https://github.com/Amarel-Taylor-Scott/startup-credits-and-application-skills/blob/main/README.md): what it is and how to use it
+
+## On the front page
+
+- [Skills Included](https://github.com/Amarel-Taylor-Scott/startup-credits-and-application-skills/blob/main/README.md#skills-included): skills/opportunity-eligibility-audit/SKILL.md; skills/cited-application-drafter/SKILL.md; skills/free-tier-and-credit-tracker/SKILL.md; skills/deadline-and-receipt-ledger/SKILL.md.
+- [Deterministic CLI (opportunity-workflow-kit)](https://github.com/Amarel-Taylor-Scott/startup-credits-and-application-skills/blob/main/README.md#deterministic-cli-opportunity-workflow-kit): Companion directory: ai-startup-funding-and-credits-directory | Teleion Labs: teleionlabs.com | Benchmarks: benchmarks.teleionlabs.com/portfolio/
+
+## Parts
+
+- [startup-credits-and-application-skills](https://github.com/Amarel-Taylor-Scott/startup-credits-and-application-skills/blob/main/SKILL.md): Routing index and pure-stdlib opportunity-workflow-kit CLI covering non-dilutive eligibility EV/hour ranking, credit burn-runway alerts, cited application verification, and
+- [cited-application-drafter](https://github.com/Amarel-Taylor-Scott/startup-credits-and-application-skills/blob/main/skills/cited-application-drafter/SKILL.md): Draft honest, evidence-backed grant, accelerator, and cloud credit applications strictly from verified receipts.
+- [deadline-and-receipt-ledger](https://github.com/Amarel-Taylor-Scott/startup-credits-and-application-skills/blob/main/skills/deadline-and-receipt-ledger/SKILL.md): Maintain a lock-free SCD Type 2 application queue with confirmation receipts and follow-up dates.
+- [free-tier-and-credit-tracker](https://github.com/Amarel-Taylor-Scott/startup-credits-and-application-skills/blob/main/skills/free-tier-and-credit-tracker/SKILL.md): Catalog cloud, AI API, hosting, and open-source free tiers with usage caps and billing-alert guardrails.
+- [opportunity-eligibility-audit](https://github.com/Amarel-Taylor-Scott/startup-credits-and-application-skills/blob/main/skills/opportunity-eligibility-audit/SKILL.md): Verify live startup credit, grant, and accelerator eligibility strictly against official program pages.
+- [src/opportunity_workflow_kit/__init__.py](https://github.com/Amarel-Taylor-Scott/startup-credits-and-application-skills/blob/main/src/opportunity_workflow_kit/__init__.py): Pure-stdlib grid-governed opportunity ranker, allocation burn planner, and cited-submission gate. File src/opportunity_workflow_kit/__init__.py.
+- [cli.py](https://github.com/Amarel-Taylor-Scott/startup-credits-and-application-skills/blob/main/src/opportunity_workflow_kit/cli.py): CLI for opportunity EV/hour ranking, allocation burn planning, cited-draft verification, and SCD2 ledgers. File src/opportunity_workflow_kit/cli.py.
+- [grid_runtime.py](https://github.com/Amarel-Taylor-Scott/startup-credits-and-application-skills/blob/main/src/opportunity_workflow_kit/grid_runtime.py): Configuration Settings Grid loader for opportunity_workflow_kit. File src/opportunity_workflow_kit/grid_runtime.py.
+
+## Data and settings
+
+- [workflow_grid.json](https://github.com/Amarel-Taylor-Scott/startup-credits-and-application-skills/blob/main/config/workflow_grid.json): Settings file config/workflow_grid.json of startup-credits-and-application-skills. Fields: schema_id, generation, active_cell_id, parameters.
+
+## Related
+
+- [ai-startup-funding-and-credits-directory](https://github.com/Amarel-Taylor-Scott/ai-startup-funding-and-credits-directory)
+
+## As data
+
+- [graph/items.jsonl](https://github.com/Amarel-Taylor-Scott/startup-credits-and-application-skills/blob/main/graph/items.jsonl): everything above, one JSON object a line
+- [graph/connections.jsonl](https://github.com/Amarel-Taylor-Scott/startup-credits-and-application-skills/blob/main/graph/connections.jsonl): what belongs to what
